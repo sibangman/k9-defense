@@ -1,5 +1,5 @@
 package com.nowman.k9defense
-//2026.12.27 수정4
+//2026.12.27 수정5
 
 import android.content.Context
 import android.graphics.Bitmap
