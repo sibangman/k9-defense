@@ -1,0 +1,128 @@
+<resources>
+    <string name="app_name">K9 Defense</string>
+    <string name="score">SCORE</string>
+    <string name="wave">WAVE</string>
+    <string name="ready">READY?</string>
+    <string name="paused">PAUSED</string>
+    <string name="resume">RESUME</string>
+    <string name="quit">QUIT</string>
+    <string name="game_over">GAME OVER</string>
+    <string name="final_score">Final Score</string>
+    <string name="tap_to_restart">Tap to Restart</string>
+    <string name="select_wave">SELECT START WAVE (1-30)</string>
+    <string name="continue_game">CONTINUE (WAVE %1$d)</string>
+    <string name="pick_wave_test">PICK A WAVE TO START TESTING</string>
+    <string name="tutorial_mode">START TUTORIAL</string>
+    <string name="boss_appearance">BOSS APPEARANCE!</string>
+    <string name="wave_clear">WAVE %1$d CLEAR!</string>
+    <string name="tap_to_capture">TAP TO ENTER SUPPLY CHANCE MODE</string>
+    <string name="mission_complete_pick">MISSION COMPLETE! PICK %1$d</string>
+    <string name="remaining_picks">REMAINING: %1$d</string>
+    <string name="tap_to_continue">TAP TO CONTINUE</string>
+    <string name="tap_to_start">TAP TO START</string>
+    <string name="captured_status">SUPPLY: %1$d / %2$d</string>
+    <string name="mission_failed">MISSION FAILED</string>
+    <string name="tap_to_return">TAP TO RETURN</string>
+    <string name="systems_ready">SYSTEMS READY</string>
+    <string name="fire">FIRE</string>
+    <string name="swipe_up">SWIPE UP</string>
+    <string name="repairing">REPAIRING...</string>
+    <string name="dash_warning">DASH WARNING!</string>
+
+    <!-- Upgrades -->
+    <string name="upg_spd_title">SPD UP</string>
+    <string name="upg_spd_desc">Fire interval reduced by 15%%. (Max Lv.10)</string>
+    <string name="upg_spd_sum">Speed +15%%</string>
+
+    <string name="upg_count_title">Count UP</string>
+    <string name="upg_count_desc">Add 1 bullet every 5 levels. Damage increases by 15%% per level.</string>
+    <string name="upg_count_sum">Bullets +1 (Current:%1$d)</string>
+
+    <string name="upg_pierce_title">Pierce UP</string>
+    <string name="upg_pierce_desc">Increases bullet penetration. Damage increases by 15%% per level.</string>
+    <string name="upg_pierce_sum">Pierce +1 (Current:%1$d)</string>
+
+    <string name="upg_splash_title">Flame Bullet</string>
+    <string name="upg_splash_desc">Powerful fire particles and 20%% additional area damage.</string>
+    <string name="upg_splash_sum">Flame (Add:%1$d%%)</string>
+
+    <string name="upg_stun_title">Frost Bullet</string>
+    <string name="upg_stun_desc">Fires freezing bullets that stop enemies for an extra 0.2s.</string>
+    <string name="upg_stun_sum">Frost +0.2s</string>
+
+    <string name="upg_laser_title">Tactical Laser</string>
+    <string name="upg_laser_desc">Fires a penetrating laser with 20%% power increase per level.</string>
+    <string name="upg_laser_sum">Laser +20%%</string>
+
+    <string name="upg_turret_title">Add Vulcan</string>
+    <string name="upg_turret_desc">Install a secondary Vulcan cannon. (Max 5)</string>
+    <string name="upg_turret_sum">Add Vulcan</string>
+
+    <string name="upg_obstacle_title">Drone Guard</string>
+    <string name="upg_obstacle_desc">Deploys an area that weakens enemies.</string>
+    <string name="upg_obstacle_sum">Deploy Guard</string>
+
+    <!-- Tutorials -->
+    <string name="tut_welcome">WELCOME TO K9 DEFENSE!</string>
+    <string name="tut_start">TAP TO START TUTORIAL</string>
+    <string name="tut_hp_1">TANK HP (DURABILITY).</string>
+    <string name="tut_hp_2">IT REPAIRS AUTOMATICALLY OVER TIME.</string>
+    <string name="tut_move_1">TOUCH THE LEFT SIDE</string>
+    <string name="tut_move_2">TO MOVE LEFT</string>
+    <string name="tut_move_3">TOUCH THE RIGHT SIDE</string>
+    <string name="tut_move_4">TO MOVE RIGHT</string>
+    <string name="tut_well_done">WELL DONE!</string>
+    <string name="tut_upg_1">CURRENT UPGRADE LEVELS</string>
+    <string name="tut_upg_2">ARE SHOWN IN THE TOP RIGHT</string>
+    <string name="tut_skill_1">GAUGE IS FULL!</string>
+    <string name="tut_skill_2">SWIPE UP ON THE LEFT GAUGE</string>
+    <string name="tut_skill_3">TO USE EMP SHOCK!</string>
+    <string name="tut_complete_1">TUTORIAL COMPLETE!</string>
+    <string name="tut_complete_2">WELL DONE, COMMANDER!</string>
+    <string name="tut_begin_wave">TAP TO START DEFENSE</string>
+
+    <!-- Capture Tutorial -->
+    <string name="cap_tut_1">MISSION COMPLETE!</string>
+    <string name="cap_tut_2">NOW ENTERING SUPPLY CHANCE MODE</string>
+    <string name="cap_tut_3">TOUCH CENTER OR</string>
+    <string name="cap_tut_4">USE BOTTOM CONTROL TO AIM</string>
+    <string name="cap_tut_5">PRESS [FIRE] BUTTON</string>
+    <string name="cap_tut_6">TO FIRE! (CHANCE: 3)</string>
+    <string name="cap_tut_7">ACQUIRE ENOUGH SUPPLIES</string>
+    <string name="cap_tut_8">TO EARN POWERFUL UPGRADES!</string>
+
+    <!-- Drone Introductions -->
+    <string name="drone_intro_title_1">NEW ENEMY: BASIC DRONE</string>
+    <string name="drone_intro_desc_1">The basic enemy drone. Advances straight forward and attacks.</string>
+    <string name="drone_intro_title_3">NEW ENEMY: MISSILE DRONE</string>
+    <string name="drone_intro_desc_3">Fires explosive and homing missiles once it reaches the center.</string>
+    <string name="drone_intro_title_5">NEW ENEMY: TANKER DRONE</string>
+    <string name="drone_intro_desc_5">A heavily armored drone with strong shields and high health.</string>
+    <string name="drone_intro_title_10">BOSS APPEARANCE: AIR BATTLESHIP</string>
+    <string name="drone_intro_desc_10">The first boss equipped with massive health and a powerful laser!</string>
+    <string name="drone_intro_title_20">BOSS APPEARANCE: TACTICAL BOSS</string>
+    <string name="drone_intro_desc_20">The second boss utilizing laser charging and heavy firepower!</string>
+    <string name="drone_intro_title_30">FINAL BOSS: COMMANDER BOSS</string>
+    <string name="drone_intro_desc_30">The ultimate boss featuring missile barrage and dash attacks!</string>
+    <string name="drone_intro_start">TOUCH TO START BATTLE</string>
+
+    <!-- Card Intro -->
+    <string name="card_intro_title">SUPPLY COMPLETE: CHOOSE CARD</string>
+    <string name="card_intro_desc">Choose an upgrade card to strengthen your tank using your acquired supplies.</string>
+    <string name="card_intro_start">TOUCH TO START CHOOSING</string>
+
+    <!-- Speed and Pattern -->
+    <string name="drone_speed_pattern">Drone Speed: %1$.2fkm / Pattern: %2$s</string>
+    <string name="pattern_o">O-type</string>
+    <string name="pattern_8">8-type</string>
+    <string name="pattern_z">Z-type</string>
+    <string name="pattern_w">W-type</string>
+
+    <!-- Obstacle Intro & Placement -->
+    <string name="obstacle_intro_title">DEPLOY DRONE GUARD</string>
+    <string name="obstacle_intro_desc">Touch and drag on screen to position the Drone Guard, then tap [CONFIRM].</string>
+    <string name="obstacle_intro_start">TAP TO START PLACEMENT</string>
+    <string name="obstacle_placement_title">DRONE GUARD POSITIONING</string>
+    <string name="obstacle_placement_desc">DRAG TO MOVE, TAP CONFIRM TO PLACE</string>
+    <string name="obstacle_confirm">CONFIRM</string>
+</resources>

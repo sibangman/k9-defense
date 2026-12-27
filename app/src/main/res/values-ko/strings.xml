@@ -1,0 +1,128 @@
+<resources>
+    <string name="app_name">K9 디펜스</string>
+    <string name="score">점수</string>
+    <string name="wave">웨이브</string>
+    <string name="ready">준비?</string>
+    <string name="paused">일시정지</string>
+    <string name="resume">계속하기</string>
+    <string name="quit">종료</string>
+    <string name="game_over">게임 오버</string>
+    <string name="final_score">최종 점수</string>
+    <string name="tap_to_restart">터치하여 다시 시작</string>
+    <string name="select_wave">시작 웨이브 선택 (1-30)</string>
+    <string name="continue_game">계속하기 (웨이브 %1$d)</string>
+    <string name="pick_wave_test">테스트할 웨이브를 선택하세요</string>
+    <string name="tutorial_mode">튜토리얼 시작</string>
+    <string name="boss_appearance">보스 출현!</string>
+    <string name="wave_clear">웨이브 %1$d 클리어!</string>
+    <string name="tap_to_capture">터치하여 보급 찬스 모드 진입</string>
+    <string name="mission_complete_pick">미션 완료! %1$d개 선택</string>
+    <string name="remaining_picks">남은 횟수: %1$d</string>
+    <string name="tap_to_continue">터치하여 계속</string>
+    <string name="tap_to_start">터치하여 시작</string>
+    <string name="captured_status">보급: %1$d / %2$d</string>
+    <string name="mission_failed">미션 실패</string>
+    <string name="tap_to_return">터치하여 복귀</string>
+    <string name="systems_ready">시스템 준비됨</string>
+    <string name="fire">발사</string>
+    <string name="swipe_up">위로 스와이프</string>
+    <string name="repairing">수리 중...</string>
+    <string name="dash_warning">돌격 경고!</string>
+
+    <!-- Upgrades -->
+    <string name="upg_spd_title">연사(SPD)</string>
+    <string name="upg_spd_desc">발사 간격이 15%% 단축됩니다. (최대 Lv.10)</string>
+    <string name="upg_spd_sum">연사 +15%%</string>
+
+    <string name="upg_count_title">탄수(Count)</string>
+    <string name="upg_count_desc">5레벨당 1발의 포탄이 추가됩니다. 매 레벨 데미지가 15%% 증가합니다.</string>
+    <string name="upg_count_sum">포탄 +1 (현재:%1$d발)</string>
+
+    <string name="upg_pierce_title">관통(Pierce)</string>
+    <string name="upg_pierce_desc">포탄의 관통력이 증가합니다. 매 레벨 데미지가 15%% 증가합니다.</string>
+    <string name="upg_pierce_sum">관통 +1 (현재:%1$d회)</string>
+
+    <string name="upg_splash_title">화염탄 추가</string>
+    <string name="upg_splash_desc">강력한 화염 파티클과 20%% 추가 광역 데미지를 입힙니다.</string>
+    <string name="upg_splash_sum">화염탄 (추가:%1$d%%)</string>
+
+    <string name="upg_stun_title">냉동탄 추가</string>
+    <string name="upg_stun_desc">적을 0.2초 더 멈추게 하는 냉동탄을 발사합니다.</string>
+    <string name="upg_stun_sum">냉동탄 +0.2s</string>
+
+    <string name="upg_laser_title">전술 레이저</string>
+    <string name="upg_laser_desc">매 레벨 위력이 20%%씩 강화되는 관통 레이저를 발사합니다.</string>
+    <string name="upg_laser_sum">레이저 +20%%</string>
+
+    <string name="upg_turret_title">발칸포 추가</string>
+    <string name="upg_turret_desc">보조 발칸포를 설치합니다. (최대 5기)</string>
+    <string name="upg_turret_sum">발칸포 추가</string>
+
+    <string name="upg_obstacle_title">드론 가드</string>
+    <string name="upg_obstacle_desc">적을 약화시키는 구역을 설치합니다.</string>
+    <string name="upg_obstacle_sum">드론 가드 설치</string>
+
+    <!-- Tutorials -->
+    <string name="tut_welcome">K9 디펜스에 오신 것을 환영합니다!</string>
+    <string name="tut_start">터치하여 튜토리얼 시작</string>
+    <string name="tut_hp_1">전차의 내구도(HP)입니다.</string>
+    <string name="tut_hp_2">시간이 지나면 자동으로 수리됩니다.</string>
+    <string name="tut_move_1">왼쪽을 터치하여</string>
+    <string name="tut_move_2">왼쪽으로 이동하세요</string>
+    <string name="tut_move_3">오른쪽을 터치하여</string>
+    <string name="tut_move_4">오른쪽으로 이동하세요</string>
+    <string name="tut_well_done">잘했어요!</string>
+    <string name="tut_upg_1">현재 업그레이드 레벨은</string>
+    <string name="tut_upg_2">우측 상단에서 확인 가능합니다</string>
+    <string name="tut_skill_1">게이지가 가득 찼습니다!</string>
+    <string name="tut_skill_2">왼쪽 게이지를 위로 스와이프하여</string>
+    <string name="tut_skill_3">EMP 쇼크를 사용하세요!</string>
+    <string name="tut_complete_1">튜토리얼 완료!</string>
+    <string name="tut_complete_2">잘 하셨습니다, 사령관님!</string>
+    <string name="tut_begin_wave">터치하여 방어 시작</string>
+
+    <!-- Capture Tutorial -->
+    <string name="cap_tut_1">미션 완료!</string>
+    <string name="cap_tut_2">이제 보급 찬스 모드가 시작됩니다</string>
+    <string name="cap_tut_3">중앙 원형 터치 또는</string>
+    <string name="cap_tut_4">하단 조정간으로 표적을 이동하세요</string>
+    <string name="cap_tut_5">[FIRE] 버튼을 눌러</string>
+    <string name="cap_tut_6">포탄을 발사하세요! (기회: 3회)</string>
+    <string name="cap_tut_7">보급품을 충분히 확보하면</string>
+    <string name="cap_tut_8">강력한 업그레이드를 얻을 수 있습니다!</string>
+
+    <!-- Drone Introductions -->
+    <string name="drone_intro_title_1">신규 적: 기본 전투 드론</string>
+    <string name="drone_intro_desc_1">가장 기본적인 적입니다. 정면으로 직진하며 전차를 공격합니다.</string>
+    <string name="drone_intro_title_3">신규 적: 미사일 드론</string>
+    <string name="drone_intro_desc_3">화면 중앙에 도달하면 폭발 및 유도 미사일을 발사합니다.</string>
+    <string name="drone_intro_title_5">신규 적: 탱커 드론</string>
+    <string name="drone_intro_desc_5">두꺼운 실드와 매우 높은 체력을 가진 강력한 중장갑 드론입니다.</string>
+    <string name="drone_intro_title_10">보스 출현: 거대 공중 전함</string>
+    <string name="drone_intro_desc_10">강력한 체력과 전용 레이저 공격을 사용하는 첫 번째 보스입니다!</string>
+    <string name="drone_intro_title_20">보스 출현: 중장갑 전술 보스</string>
+    <string name="drone_intro_desc_20">강력한 레이저 충전 및 광역 공격을 구사하는 두 번째 보스입니다!</string>
+    <string name="drone_intro_title_30">최종 보스 출현: 사령관급 초거대 보스</string>
+    <string name="drone_intro_desc_30">미사일 난사 및 고속 돌격 패턴을 사용하는 최종 보스입니다!</string>
+    <string name="drone_intro_start">터치하여 전투 시작</string>
+
+    <!-- Card Intro -->
+    <string name="card_intro_title">보급 완료: 카드 선택</string>
+    <string name="card_intro_desc">획득한 보급으로 전차를 강화할 업그레이드 카드를 선택하세요.</string>
+    <string name="card_intro_start">터치하여 카드 선택 시작</string>
+
+    <!-- Speed and Pattern -->
+    <string name="drone_speed_pattern">드론 속도: %1$.2fkm / 패턴: %2$s</string>
+    <string name="pattern_o">O형</string>
+    <string name="pattern_8">8형</string>
+    <string name="pattern_z">Z형</string>
+    <string name="pattern_w">W형</string>
+
+    <!-- Obstacle Intro & Placement -->
+    <string name="obstacle_intro_title">드론 가드 배치 안내</string>
+    <string name="obstacle_intro_desc">화면을 터치 및 드래그하여 드론 가드를 설치할 위치를 지정한 후 [배치 완료]를 누르세요.</string>
+    <string name="obstacle_intro_start">터치하여 배치 시작</string>
+    <string name="obstacle_placement_title">드론 가드 위치 설정</string>
+    <string name="obstacle_placement_desc">드래그하여 이동 후 배치 완료 터치</string>
+    <string name="obstacle_confirm">배치 완료</string>
+</resources>
